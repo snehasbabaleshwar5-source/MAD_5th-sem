@@ -1,0 +1,1 @@
+ D:\\MAD\\madpbl\\.dart_tool\\flutter_build\\eaa90ab62d978847e1d0eaf0ca75821c\\native_assets.json: 
